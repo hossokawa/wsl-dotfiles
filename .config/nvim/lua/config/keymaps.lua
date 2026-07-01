@@ -37,3 +37,6 @@ set("n", "<leader>|", "<C-W>v", { desc = "Split Window Right", remap = true })
 
 -- don't be mad
 set("n", "<C-c>", "<esc>")
+
+-- Neotree
+set("n", "<leader>e", "<cmd>Neotree toggle<cr>")

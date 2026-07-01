@@ -1,5 +1,12 @@
 vim.g.mapleader = " "
 
+vim.o.laststatus = 3
+vim.cmd([[
+    let g:loaded_netrw = 1
+    let g:loaded_netrwPlugin = 1
+    set nohidden
+]])
+
 vim.o.nu = true
 vim.o.relativenumber = true
 
