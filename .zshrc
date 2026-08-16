@@ -4,6 +4,8 @@ export PATH="$PATH:/usr/local/go/bin"
 export GOPATH="$HOME/go"
 export PATH="$PATH:$GOROOT/bin:$GOPATH/bin"
 
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+
 # Set zinit directory
 ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
 
@@ -67,13 +69,10 @@ alias ls='ls --color'
 alias md='mkdir'
 alias lg='lazygit'
 alias vim='nvim'
-alias svi='NVIM_APPNAME=scratch.nvim nvim'
 
 # Shell integrations
-eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
-eval "$(zoxide init --cmd cd zsh)"
-# source <(fzf --zsh)
 eval "$(fzf --zsh)"
+eval "$(zoxide init --cmd cd zsh)"
 
 # bun completions
 [ -s "/home/hossokawa/.bun/_bun" ] && source "/home/hossokawa/.bun/_bun"
