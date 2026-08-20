@@ -140,6 +140,9 @@ description = "open lazygit"
 # directory = "~/.herdr/worktrees"
 
 [ui]
+# Fix WSL cursor
+host_cursor = "native"
+
 # Sidebar width (auto-scaled based on workspace names, this sets the default)
 # sidebar_width = 26
 
@@ -223,6 +226,7 @@ description = "open lazygit"
 # [ui.sound.agents]
 # droid = "off"
 
+enabled = false
 [session]
 # Resume supported AI-agent panes into their native conversation sessions after
 # a Herdr server restart. Requires official integrations that report session refs.

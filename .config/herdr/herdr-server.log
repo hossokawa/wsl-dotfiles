@@ -1,0 +1,377 @@
+2026-08-18T14:32:39.260198Z  INFO herdr::api::server: api server listening path=/home/hossokawa/.config/herdr/herdr.sock
+2026-08-18T14:32:39.262494Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-08-18T14:32:39.936105Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-18T14:32:39.942403Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-18T14:32:39.943667Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=901
+2026-08-18T14:32:39.944019Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w1" pane_id=1
+2026-08-18T14:32:39.944055Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-08-18T14:32:39.944065Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-18T14:32:39.944071Z  INFO herdr::server::headless: created startup workspace cwd=/home/hossokawa/code
+2026-08-18T14:32:39.944136Z  INFO herdr::server::headless: client protocol socket listening path=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-18T14:32:39.944185Z  INFO herdr::server::headless: herdr server started api_socket=/home/hossokawa/.config/herdr/herdr.sock client_socket=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-18T14:32:39.944438Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=877
+2026-08-18T14:32:39.998594Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-18T14:32:40.197848Z  INFO herdr::server::headless: client connected client_id=2 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-18T14:32:44.946603Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=1
+2026-08-18T14:32:55.392669Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-18T14:33:00.394730Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=1
+2026-08-18T14:33:39.857029Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-18T14:33:44.858887Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=1
+2026-08-18T14:33:47.379421Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=38 cols=169 scrollback_limit_bytes=10000000
+2026-08-18T14:33:47.381105Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=1405
+2026-08-18T14:33:47.381397Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-18T14:33:47.381409Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-18T14:33:51.665853Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-18T14:33:56.667513Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=1
+2026-08-18T14:35:47.573873Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:35:47.724029Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:36:04.062892Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:36:07.087397Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:36:08.569137Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:36:38.583598Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-18T14:36:42.997510Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-18T14:36:47.998970Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=1
+2026-08-18T14:37:28.357179Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-18T14:37:33.359878Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=1
+2026-08-18T14:37:41.745194Z  WARN herdr::app::input: failed to open pane URL err=No such file or directory (os error 2) url=http://127.0.0.1:8000
+2026-08-18T14:37:44.294824Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-08-18T14:39:56.500123Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-18T14:40:01.502981Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=1
+2026-08-18T14:40:36.825047Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:40:36.989883Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:40:38.471820Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:40:38.627798Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:40:40.066628Z  INFO herdr::server::headless: client detach requested via keybind client_id=2
+2026-08-18T14:40:40.068832Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-08-18T14:41:05.705491Z  INFO herdr::server::headless: client connected client_id=4 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-18T14:41:07.572828Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:41:10.631582Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:41:10.782328Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:41:10.932537Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:41:36.555472Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=38 cols=169 scrollback_limit_bytes=10000000
+2026-08-18T14:41:36.557157Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=9973
+2026-08-18T14:41:36.557613Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w2" pane_id=3
+2026-08-18T14:41:36.557643Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-08-18T14:41:36.557651Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-18T14:41:41.560616Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-18T14:42:51.965761Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:42:56.600789Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:43:31.055544Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:43:33.675844Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:43:37.754524Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:43:44.545443Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:43:44.725359Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:43:52.673377Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:43:52.840316Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:43:57.292360Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:46:36.481002Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:47:22.571956Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:47:24.080808Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:47:26.569707Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:47:26.724064Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:47:28.685689Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:47:28.845590Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:47:33.670621Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:47:33.838562Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:47:37.099615Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:47:37.253503Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:48:27.238973Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:48:32.351164Z  INFO herdr::server::headless: client detach requested via keybind client_id=4
+2026-08-18T14:48:32.352959Z  INFO herdr::server::headless: client disconnected client_id=4
+2026-08-18T14:49:02.752251Z  INFO herdr::server::headless: client connected client_id=6 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-18T14:49:07.392725Z  INFO herdr::server::headless: client detach requested via keybind client_id=6
+2026-08-18T14:49:07.394481Z  INFO herdr::server::headless: client disconnected client_id=6
+2026-08-18T14:49:08.414397Z  INFO herdr::server::headless: client connected client_id=8 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-18T14:49:11.843737Z  INFO herdr::app::actions: copied selection to clipboard
+2026-08-18T14:49:48.370419Z  INFO herdr::app::actions: copied selection to clipboard
+2026-08-18T14:51:42.654554Z  INFO herdr::server::headless: client detach requested via keybind client_id=8
+2026-08-18T14:51:42.656432Z  INFO herdr::server::headless: client disconnected client_id=8
+2026-08-18T14:51:51.715873Z  INFO herdr::server::headless: client connected client_id=10 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-18T14:53:22.292664Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-18T14:53:24.723738Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-08-18T14:53:24.723773Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-18T14:53:29.725348Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-18T14:53:30.374926Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:53:33.435449Z  INFO herdr::server::headless: client detach requested via keybind client_id=10
+2026-08-18T14:53:33.437218Z  INFO herdr::server::headless: client disconnected client_id=10
+2026-08-18T14:53:59.073229Z  INFO herdr::server::headless: client connected client_id=12 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-18T14:54:10.403326Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-08-18T14:54:10.403363Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-18T14:54:15.405416Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-18T14:54:34.891187Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:55:40.830866Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:56:05.557431Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=38 cols=147 scrollback_limit_bytes=10000000
+2026-08-18T14:56:05.559222Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=12067
+2026-08-18T14:56:05.559678Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w3" pane_id=4
+2026-08-18T14:56:05.559709Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w3"
+2026-08-18T14:56:05.559749Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-08-18T14:56:08.530220Z  INFO herdr::logging: workspace closed event="workspace.close" subsystem="workspace" outcome="ok" workspace_id="w3"
+2026-08-18T14:56:08.531597Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-08-18T14:56:08.551302Z  INFO herdr::pane: pane session terminated pane=4 pid=12067 signal=Hangup
+2026-08-18T14:56:08.551507Z  WARN herdr::app::actions: PaneDied for unknown pane pane=4
+2026-08-18T14:56:13.553918Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-18T14:56:20.013542Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:56:20.183304Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T14:57:30.099495Z  INFO herdr::server::headless: client resize client_id=12 cols=80 rows=24 cell_width_px=0 cell_height_px=0
+2026-08-18T14:57:30.103034Z  INFO herdr::server::headless: client detached client_id=12
+2026-08-18T14:57:30.103100Z  INFO herdr::server::headless: client disconnected client_id=12
+2026-08-18T15:02:39.937373Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-18T15:02:40.019474Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-18T15:24:58.607757Z  INFO herdr::server::headless: server shutdown initiated
+2026-08-18T15:24:58.657919Z  INFO herdr::server::headless: completing server shutdown
+2026-08-18T15:24:58.658447Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-18T15:24:58.658489Z  INFO herdr::server::headless: headless server exiting
+2026-08-18T15:24:58.661524Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-08-18T15:24:58.680308Z  INFO herdr::pane: pane session terminated pane=3 pid=9973 signal=Hangup
+2026-08-18T15:24:58.689850Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-08-18T15:24:58.721612Z  INFO herdr::pane: pane session terminated pane=2 pid=1405 signal=Hangup
+2026-08-18T15:24:58.725216Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-08-18T15:24:58.743881Z  INFO herdr::pane: pane session terminated pane=1 pid=901 signal=Hangup
+2026-08-18T15:24:58.747542Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=877
+2026-08-18T15:25:05.236863Z  INFO herdr::api::server: api server listening path=/home/hossokawa/.config/herdr/herdr.sock
+2026-08-18T15:25:05.239350Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-18T15:25:05.241473Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=19752
+2026-08-18T15:25:05.241729Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-18T15:25:05.243054Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=19755
+2026-08-18T15:25:05.243381Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-18T15:25:05.244692Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=19758
+2026-08-18T15:25:05.244985Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=2
+2026-08-18T15:25:05.244994Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-08-18T15:25:05.834399Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-18T15:25:05.836759Z  INFO herdr::server::headless: restored session already has workspaces; ignoring startup cwd cwd=/home/hossokawa
+2026-08-18T15:25:05.836937Z  INFO herdr::server::headless: client protocol socket listening path=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-18T15:25:05.836976Z  INFO herdr::server::headless: herdr server started api_socket=/home/hossokawa/.config/herdr/herdr.sock client_socket=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-18T15:25:05.837197Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=19734
+2026-08-18T15:25:05.905731Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.8.0"
+2026-08-18T15:25:05.905785Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-18T15:25:06.090477Z  INFO herdr::server::headless: client connected client_id=2 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-18T15:25:06.113309Z  INFO herdr::update: auto-update check: v0.8.0 available through Homebrew, waiting for explicit install
+2026-08-18T15:25:11.999600Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=38 cols=169 scrollback_limit_bytes=10000000
+2026-08-18T15:25:12.001541Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=20118
+2026-08-18T15:25:12.001768Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-08-18T15:25:16.461665Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-08-18T15:25:16.481170Z  INFO herdr::pane: pane session terminated pane=4 pid=20118 signal=Hangup
+2026-08-18T15:25:16.481317Z  WARN herdr::app::actions: PaneDied for unknown pane pane=4
+2026-08-18T15:25:20.628258Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-08-18T15:25:20.628288Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-18T15:25:29.824111Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-18T15:25:33.174574Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:25:34.544008Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-18T15:25:39.391008Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-18T15:25:40.144036Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-18T15:25:41.297491Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-18T15:25:46.298829Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-18T15:25:50.744079Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:25:55.253998Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:25:56.559409Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:25:57.610961Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:25:59.011891Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:00.789910Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:02.365058Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:04.301914Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:07.721808Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-08-18T15:26:07.721835Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-18T15:26:11.030063Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:11.198875Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:12.723848Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-18T15:26:20.676753Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:22.364429Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:22.848891Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:23.026766Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:24.141692Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:26.304765Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-08-18T15:26:26.304845Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-18T15:26:28.050683Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:31.307357Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-18T15:26:33.657748Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:26:40.584686Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T15:55:05.925498Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-18T16:25:05.912011Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-18T16:55:05.921491Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-18T17:25:05.907597Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-18T17:55:05.920031Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-18T18:07:09.123917Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T18:07:12.820655Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T18:07:15.246656Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T18:07:17.028428Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T18:07:19.063460Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T18:07:25.366610Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-18T18:07:26.390621Z  INFO herdr::server::headless: client detach requested via keybind client_id=2
+2026-08-18T18:07:26.395617Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-08-18T18:08:25.398458Z  INFO herdr::server::headless: server shutdown initiated
+2026-08-18T18:08:25.448621Z  INFO herdr::server::headless: completing server shutdown
+2026-08-18T18:08:25.449495Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-18T18:08:25.449604Z  INFO herdr::server::headless: headless server exiting
+2026-08-18T18:08:25.462243Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-08-18T18:08:25.473782Z  INFO herdr::pane: pane session terminated pane=1 pid=19752 signal=Hangup
+2026-08-18T18:08:25.484994Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-08-18T18:08:25.495269Z  INFO herdr::pane: pane session terminated pane=3 pid=19758 signal=Hangup
+2026-08-18T18:08:25.507642Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-08-18T18:08:25.598296Z  INFO herdr::pane: pane session terminated pane=2 pid=19755 signal=Hangup
+2026-08-18T18:08:25.602633Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=19734
+2026-08-18T18:08:27.598817Z  INFO herdr::api::server: api server listening path=/home/hossokawa/.config/herdr/herdr.sock
+2026-08-18T18:08:27.601041Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-18T18:08:27.603245Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=41456
+2026-08-18T18:08:27.603876Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-18T18:08:27.605286Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=41459
+2026-08-18T18:08:27.605586Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-18T18:08:27.607550Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=41462
+2026-08-18T18:08:27.607917Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=2
+2026-08-18T18:08:27.607933Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-08-18T18:08:28.363364Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-18T18:08:28.368647Z  INFO herdr::server::headless: restored session already has workspaces; ignoring startup cwd cwd=/home/hossokawa
+2026-08-18T18:08:28.368816Z  INFO herdr::server::headless: client protocol socket listening path=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-18T18:08:28.368847Z  INFO herdr::server::headless: herdr server started api_socket=/home/hossokawa/.config/herdr/herdr.sock client_socket=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-18T18:08:28.369096Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=41438
+2026-08-18T18:08:28.449065Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-18T18:08:28.621969Z  INFO herdr::server::headless: client connected client_id=2 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-18T18:38:28.364494Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-18T18:38:28.485259Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-18T19:08:28.365955Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-18T19:08:28.445937Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-18T19:24:29.340324Z  INFO herdr::server::headless: client detached client_id=2
+2026-08-18T19:24:29.346912Z  INFO herdr::server::headless: client disconnected client_id=2
+                                                                                     2026-08-19T00:40:33.175835Z  INFO herdr::api::server: api server listening path=/home/hossokawa/.config/herdr/herdr.sock
+2026-08-19T00:40:33.178330Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-19T00:40:33.179425Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=12212
+2026-08-19T00:40:33.179801Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-19T00:40:33.180811Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=12215
+2026-08-19T00:40:33.181106Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-19T00:40:33.182179Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=12218
+2026-08-19T00:40:33.182514Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=2
+2026-08-19T00:40:33.182540Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-08-19T00:40:33.846693Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-19T00:40:33.849809Z  INFO herdr::server::headless: restored session already has workspaces; ignoring startup cwd cwd=/home/hossokawa/code/python/api-example
+2026-08-19T00:40:33.849922Z  INFO herdr::server::headless: client protocol socket listening path=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-19T00:40:33.849953Z  INFO herdr::server::headless: herdr server started api_socket=/home/hossokawa/.config/herdr/herdr.sock client_socket=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-19T00:40:33.850213Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=12194
+2026-08-19T00:40:33.912109Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-19T00:40:34.103161Z  INFO herdr::server::headless: client connected client_id=2 cols=173 rows=40 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-19T00:40:36.352902Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-19T00:40:37.331258Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-19T00:40:40.457382Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-08-19T00:40:40.457423Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-19T00:40:45.460029Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-19T00:40:47.480253Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-08-19T00:40:47.480292Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-19T00:40:52.482622Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-19T00:40:53.218428Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T00:40:53.389356Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T00:40:53.542331Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T00:40:58.422396Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T00:40:58.831310Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T00:41:20.751188Z  INFO herdr::server::headless: client resize client_id=2 cols=173 rows=39 cell_width_px=0 cell_height_px=0
+2026-08-19T00:47:03.924335Z  INFO herdr::server::headless: client detach requested via keybind client_id=2
+2026-08-19T00:47:03.926168Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-08-19T00:47:06.203788Z  INFO herdr::server::headless: client connected client_id=4 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-19T00:47:25.935540Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T00:47:29.029245Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T00:47:34.605143Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-08-19T00:47:34.605173Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-19T00:47:39.607383Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-19T00:48:01.454858Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T00:48:03.423952Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T00:48:39.611609Z  INFO herdr::server::headless: client detach requested via keybind client_id=4
+2026-08-19T00:48:39.613092Z  INFO herdr::server::headless: client disconnected client_id=4
+2026-08-19T01:09:16.932141Z  INFO herdr::api::server: api server listening path=/home/hossokawa/.config/herdr/herdr.sock
+2026-08-19T01:09:16.935200Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-19T01:09:16.936235Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=665
+2026-08-19T01:09:16.937906Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-19T01:09:16.939019Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=668
+2026-08-19T01:09:16.939449Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-19T01:09:16.940725Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=671
+2026-08-19T01:09:16.941776Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=2
+2026-08-19T01:09:16.941799Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-08-19T01:09:17.601785Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-19T01:09:17.607770Z  INFO herdr::server::headless: restored session already has workspaces; ignoring startup cwd cwd=/home/hossokawa
+2026-08-19T01:09:17.607886Z  INFO herdr::server::headless: client protocol socket listening path=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-19T01:09:17.607916Z  INFO herdr::server::headless: herdr server started api_socket=/home/hossokawa/.config/herdr/herdr.sock client_socket=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-19T01:09:17.608155Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=647
+2026-08-19T01:09:17.745023Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-19T01:09:17.861019Z  INFO herdr::server::headless: client connected client_id=2 cols=173 rows=40 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-19T01:09:19.727307Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-08-19T01:09:19.727349Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-19T01:09:24.729212Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-19T01:09:31.112417Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T01:09:41.536158Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-19T01:09:46.538712Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-19T01:09:47.408236Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-19T01:09:52.410896Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-19T01:11:10.244547Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-08-19T01:11:10.244585Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-19T01:11:15.247351Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-19T01:11:41.505285Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T01:11:47.061306Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T01:11:52.042211Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T01:11:56.929113Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T01:11:57.079281Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T01:11:58.201209Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-08-19T01:11:58.201269Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-19T01:11:59.796343Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T01:12:02.464089Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T01:12:03.202581Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-19T01:12:19.095339Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T01:12:43.020078Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-19T01:12:45.625789Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-19T01:12:47.769821Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T01:12:50.628094Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-19T01:13:07.156787Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-19T01:13:07.583748Z  INFO herdr::server::headless: client detach requested via keybind client_id=2
+2026-08-19T01:13:07.585643Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-08-20T13:30:58.983351Z  INFO herdr::api::server: api server listening path=/home/hossokawa/.config/herdr/herdr.sock
+2026-08-20T13:30:58.986891Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-20T13:30:58.988219Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=1476
+2026-08-20T13:30:58.989551Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-20T13:30:58.990752Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=1479
+2026-08-20T13:30:58.991180Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-08-20T13:30:58.992509Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=1482
+2026-08-20T13:30:58.993776Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=2
+2026-08-20T13:30:58.993790Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-08-20T13:30:59.723377Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-08-20T13:30:59.729876Z  INFO herdr::server::headless: restored session already has workspaces; ignoring startup cwd cwd=/home/hossokawa/.dotfiles
+2026-08-20T13:30:59.729994Z  INFO herdr::server::headless: client protocol socket listening path=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-20T13:30:59.730024Z  INFO herdr::server::headless: herdr server started api_socket=/home/hossokawa/.config/herdr/herdr.sock client_socket=/home/hossokawa/.config/herdr/herdr-client.sock
+2026-08-20T13:30:59.730267Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=1458
+2026-08-20T13:30:59.771373Z  INFO herdr::logging: update available event="update.available" subsystem="update" outcome="ok" version="0.8.2"
+2026-08-20T13:30:59.983284Z  INFO herdr::server::headless: client connected client_id=2 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-20T13:31:00.219372Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-20T13:31:00.441668Z  INFO herdr::update: auto-update check: v0.8.2 available through Homebrew, waiting for explicit install
+2026-08-20T13:31:02.968084Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-20T13:31:03.904019Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-20T13:31:08.905572Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-20T13:31:10.111117Z  INFO herdr::server::headless: client detach requested via keybind client_id=2
+2026-08-20T13:31:10.112491Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-08-20T14:01:00.288357Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-20T14:16:02.887073Z  INFO herdr::server::headless: client connected client_id=4 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-20T14:16:06.598211Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-20T14:16:07.341225Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-20T14:16:12.342821Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-20T14:24:10.873320Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-08-20T14:24:10.874356Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-08-20T14:24:15.877798Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-20T14:24:23.091434Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-20T14:31:00.230412Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-20T14:36:40.096275Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-20T14:36:41.113592Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-20T14:36:47.606548Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-08-20T14:42:55.831921Z  INFO herdr::server::headless: client detach requested via keybind client_id=4
+2026-08-20T14:42:55.835538Z  INFO herdr::server::headless: client disconnected client_id=4
+2026-08-20T15:01:00.345445Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-20T15:26:14.110548Z  INFO herdr::server::headless: client connected client_id=6 cols=173 rows=39 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-08-20T15:26:16.834989Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-08-20T15:26:16.835195Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-20T15:26:21.839340Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-20T15:30:59.862355Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-20T16:00:59.837582Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-20T16:31:00.235766Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-20T17:01:17.742921Z  WARN herdr::detect::manifest_update: agent detection manifest update failed: failed to fetch https://herdr.dev/agent-detection/index.toml
+2026-08-20T17:31:00.282065Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-20T18:01:00.221158Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-20T18:30:59.836961Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="qwen"
+2026-08-20T18:46:07.163602Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-20T18:46:12.169613Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-20T18:46:33.269045Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-08-20T18:46:33.918034Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-08-20T18:46:38.919765Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/hossokawa/.config/herdr/session.json workspaces=2
+2026-08-20T18:53:58.211538Z  INFO herdr::server::headless: client detach requested via keybind client_id=6
+2026-08-20T18:53:58.215367Z  INFO herdr::server::headless: client disconnected client_id=6

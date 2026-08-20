@@ -1,11 +1,18 @@
 vim.g.mapleader = " "
 
 vim.o.laststatus = 3
-vim.cmd([[
-    let g:loaded_netrw = 1
-    let g:loaded_netrwPlugin = 1
-    set nohidden
-]])
+
+vim.g.clipboard = {
+    name = "win32yank",
+    copy = {
+        ["+"] = "win32yank.exe -i --crlf",
+        ["*"] = "win32yank.exe -i --crlf",
+    },
+    paste = {
+        ["+"] = "win32yank.exe -o --lf",
+        ["*"] = "win32yank.exe -o --lf",
+    },
+}
 
 vim.o.nu = true
 vim.o.relativenumber = true
@@ -35,5 +42,4 @@ vim.o.updatetime = 50
 
 vim.o.colorcolumn = "80"
 
-vim.g.netrw_browse_split = 0
-vim.g.netrw_winsize = 25
+vim.o.showmode = false

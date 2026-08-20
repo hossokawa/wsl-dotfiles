@@ -1,73 +1,75 @@
 return {
-	-- {
-	-- 	"romgrk/barbar.nvim",
-	-- 	dependencies = {
-	-- 		"lewis6991/gitsigns.nvim",
-	-- 		"nvim-tree/nvim-web-devicons",
-	-- 	},
-	-- 	init = function()
-	-- 		vim.g.barbar_auto_setup = false
-	-- 	end,
-	-- 	opts = {},
-	-- 	version = "^1.0.0",
-	-- },
-	{
-		"akinsho/bufferline.nvim",
-		dependencies = { "nvim-tree/nvim-web-devicons" },
-		version = "*",
-		opts = {
-			options = {
-				always_show_bufferline = false,
-				offsets = {
-					{
-						filetype = "neo-tree",
-						text = "NeoTree",
-						text_align = "left",
-						separator = true,
-					},
-				},
-			},
-		},
-	},
-	{
-		"tamton-aquib/staline.nvim",
-		dependencies = { "nvim-tree/nvim-web-devicons" },
-		config = function()
-			require("staline").setup({
-				defaults = {
-					left_separator = " ",
-					right_separator = " ",
-					mod_symbol = "",
-					line_column = "%l:%c",
-				},
-				mode_icons = {
-					["n"] = "NORMAL",
-					["no"] = "NORMAL",
-					["nov"] = "NORMAL",
-					["noV"] = "NORMAL",
-					["niI"] = "NORMAL",
-					["niR"] = "NORMAL",
-					["niV"] = "NORMAL",
-					["i"] = "INSERT",
-					["ic"] = "INSERT",
-					["ix"] = "INSERT",
-					["s"] = "INSERT",
-					["S"] = "INSERT",
-					["v"] = "VISUAL",
-					["V"] = "VISUAL",
-					[""] = "VISUAL",
-					["r"] = "REPLACE",
-					["r?"] = "REPLACE",
-					["R"] = "REPLACE",
-					["c"] = "COMMAND",
-					["t"] = "TERMINAL",
-				},
-				sections = {
-					left = { "-mode", " ", "branch", "file_name", "lsp" },
-					mid = {},
-					right = { "line_column" },
-				},
-			})
-		end,
-	},
+    {
+        "akinsho/bufferline.nvim",
+        event = "VeryLazy",
+        opts = {
+            options = {
+                always_show_bufferline = false,
+                offsets = {
+                    {
+                        filetype = "neo-tree",
+                        text = "NeoTree",
+                        text_align = "left",
+                        separator = true,
+                    },
+                    { filetype = "snacks_layout_box" }
+                },
+            },
+        },
+    },
+    {
+        "nvim-lualine/lualine.nvim",
+        dependencies = { "nvim-tree/nvim-web-devicons" },
+        opts = {
+            options = {
+                theme = "auto",
+                component_separators = { left = "", right = "" },
+                section_separators = { left = "", right = "" },
+                globalstatus = true,
+            },
+            sections = {
+                lualine_a = { "mode" },
+                lualine_b = { "branch" },
+                lualine_c = {
+                    {
+                        "filetype", icon_only = true, separator = "", padding = { left = 1, right = 0 }
+                    },
+                    "filename",
+                    {
+                        "diagnostics",
+                    }
+                },
+                lualine_x = {
+                    {
+                        function() return require("noice").api.status.command.get() end,
+                        cond = function() return package.loaded["noice"] and require("noice").api.status.command.has() end,
+                        color = function() return { fg = Snacks.util.color("Statement") } end,
+                    },
+                    -- stylua: ignore
+                    {
+                        function() return require("noice").api.status.mode.get() end,
+                        cond = function() return package.loaded["noice"] and require("noice").api.status.mode.has() end,
+                        color = function() return { fg = Snacks.util.color("Constant") } end,
+                    },
+                },
+                lualine_y = { "diff" },
+                lualine_z = { "location" },
+            }
+        }
+    },
+    {
+        "folke/noice.nvim",
+        event = "VeryLazy",
+        dependencies = {
+            "MunifTanjim/nui.nvim",
+            -- "rcarriga/nvim-notify",
+        },
+        opts = {
+            presets = {
+                bottom_search = true,
+                command_palette = true,
+                lsp_doc_border = false,
+            }
+        },
+    }
 }

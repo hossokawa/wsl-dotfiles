@@ -3,6 +3,7 @@ export PATH="$PATH:/home/linuxbrew/.linuxbrew/Cellar/oh-my-posh/24.19.0/bin"
 export PATH="$PATH:/usr/local/go/bin"
 export GOPATH="$HOME/go"
 export PATH="$PATH:$GOROOT/bin:$GOPATH/bin"
+export COLORTERM=truecolor
 
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
